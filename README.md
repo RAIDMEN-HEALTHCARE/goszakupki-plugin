@@ -32,16 +32,22 @@ PostToolUse на `Get-KTRU-Details`, `Show-KTRU-Card`, `Get-Zakupka-Details`, `S
 
 ## Установка
 
+Нужны коннекторы zakupki, RZN, Pravo и FAS в аккаунте claude.ai (`https://raidmen.ru/mcp-servers/<имя>/mcp`,
+вход через сервер авторизации raidmen) — плагин работает поверх них.
+
+Claude Code:
+
 ```bash
-claude plugin marketplace add /Users/andyjazzy/Documents/codes/goszakupki-plugin
+claude plugin marketplace add https://git.dev.andyjazzy.cloud/raidmen/goszakupki-plugin.git
 ```
 
 ```bash
 claude plugin install goszakupki-med@goszakupki
 ```
 
-Для Cowork и чата claude.ai — загрузить плагин в claude.ai (Customize → Plugins); включённые там
-плагины синхронизируются в Cowork и Claude Code.
+Claude Desktop, Cowork, claude.ai: Customize → Plugins → «+» в Personal plugins → Add marketplace →
+Add from a repository → `https://git.dev.andyjazzy.cloud/raidmen/goszakupki-plugin.git`, затем
+установить `goszakupki-med`.
 
 ## Проверка
 
