@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*__(Get-KTRU-Details|Show-KTRU-Card|Get-Zakupka-Details|Show-Zakupka-Card|Get-RZN-Details|Show-RZN-Card)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/next_steps.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

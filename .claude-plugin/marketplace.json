@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "goszakupki",
+  "description": "Плагины для работы с госзакупками медицинских изделий.",
+  "owner": { "name": "airaneel" },
+  "plugins": [
+    {
+      "name": "goszakupki-med",
+      "source": "./",
+      "description": "Закупки медизделий: маршрут между коннекторами zakupki/RZN/Pravo/FAS, разбор закупки и ТЗ, аналоги, нацрежим.",
+      "category": "productivity"
+    }
+  ]
+}
