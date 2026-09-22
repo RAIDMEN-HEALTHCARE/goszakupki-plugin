@@ -23,6 +23,7 @@ description: >
 | Регистрационные удостоверения, аналоги | RZN: Search-KVMI-Codes (код → recordId) → Search-RZN-Documents(nom_classifier_ids) → Get-RZN-Details / Show-RZN-Card, выписка — Get-RZN-Registry-Statement |
 | Нацрежим, требования к ТЗ, любые нормы | Pravo: Search-Legal-Acts (states=in_force, in_force_amended) → Read-Legal-Act |
 | Жалобы, решения ФАС по заказчику или предмету | FAS: Search-FAS → Get-FAS-Case |
+| Составить или проверить ТЗ | skill `tz`, команда `/tz` |
 
 ## Грабли, которые уже стоили времени
 
