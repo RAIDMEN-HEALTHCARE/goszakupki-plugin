@@ -38,7 +38,7 @@ PostToolUse на `Get-KTRU-Details`, `Show-KTRU-Card`, `Get-Zakupka-Details`, `S
 Claude Code:
 
 ```bash
-claude plugin marketplace add https://git.dev.andyjazzy.cloud/raidmen/goszakupki-plugin.git
+claude plugin marketplace add RAIDMEN-HEALTHCARE/goszakupki-plugin
 ```
 
 ```bash
@@ -46,8 +46,12 @@ claude plugin install goszakupki-med@goszakupki
 ```
 
 Claude Desktop, Cowork, claude.ai: Customize → Plugins → «+» в Personal plugins → Add marketplace →
-Add from a repository → `https://git.dev.andyjazzy.cloud/raidmen/goszakupki-plugin.git`, затем
-установить `goszakupki-med`.
+Add from a repository → `RAIDMEN-HEALTHCARE/goszakupki-plugin`, затем установить `goszakupki-med`.
+Новые версии приходят сами. Автообновление в Claude Code: `/plugin` → Marketplaces → goszakupki →
+Enable auto-update.
+
+Репозиторий ведётся на Forgejo (`git.dev.andyjazzy.cloud/raidmen/goszakupki-plugin`); `origin`
+пушит в оба адреса, GitHub — публичное зеркало для установки.
 
 ## Проверка
 
