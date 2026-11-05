@@ -85,3 +85,10 @@ class NextSteps(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AiTextMarkers(unittest.TestCase):
+    def test_self_check(self):
+        script = Path(__file__).parent.parent / "skills" / "ai-text-check" / "markers.py"
+        run = subprocess.run([sys.executable, script, "--test"], capture_output=True, text=True)
+        self.assertEqual(run.stdout.strip(), "ok", run.stderr)
