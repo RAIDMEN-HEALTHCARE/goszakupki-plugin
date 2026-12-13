@@ -18,7 +18,7 @@ description: >
 | Вопрос | Коннектор и тулы |
 |---|---|
 | Найти закупки, контракты, планы, запросы цен | zakupki: Search-Zakupki, Search-Contracts, Search-OrderPlans, Search-PriceRequests |
-| Карточка закупки, документы, ТЗ | zakupki: Get-Zakupka-Details (Show-Zakupka-Card — если пользователь хочет «открыть»), Get-Zakupka-Documents → Read-Document |
+| Карточка закупки, документы, ТЗ | zakupki: Get-Zakupka-Details (Show-Zakupka-Card — если пользователь хочет «открыть»), Get-Documents(kind="zakupka") → Read-Document |
 | Позиция КТРУ, характеристики, КВМИ | zakupki: Search-KTRU → Get-KTRU-Details (Show-KTRU-Card — «покажи») |
 | Регистрационные удостоверения, аналоги | RZN: Search-KVMI-Codes (код → recordId) → Search-RZN-Documents(nom_classifier_ids) → Get-RZN-Details / Show-RZN-Card, выписка — Get-RZN-Registry-Statement |
 | Нацрежим, требования к ТЗ, любые нормы | Pravo: Search-Legal-Acts (states=in_force, in_force_amended) → Read-Legal-Act |

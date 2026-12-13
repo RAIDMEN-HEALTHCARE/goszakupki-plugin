@@ -119,7 +119,7 @@ def zakupka(response, now: datetime) -> str | None:
         # ЕИС has no working customer filter: search the customer by name; the ИНН is for rus-profile.
         hints.append(f"История заказчика (ИНН {inn}): Search-Contracts по его названию — у кого и почём он уже "
                      "покупал; фильтра по ИНН заказчика в ЕИС нет.")
-    hints.append("ТЗ: Get-Zakupka-Documents → Read-Document (mode=tables для таблиц характеристик).")
+    hints.append("ТЗ: Get-Documents(kind=zakupka) → Read-Document (mode=tables для таблиц характеристик).")
     return " ".join(hints)
 
 
